@@ -18,6 +18,7 @@ INSTALLED_APPS = [
     'apps.servicos',
     'apps.profissionais',
     'apps.agendamentos',
+    'apps.feriados',
 ]
 
 AUTH_USER_MODEL = 'usuarios.Usuario'
